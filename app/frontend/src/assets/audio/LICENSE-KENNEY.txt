@@ -1,0 +1,26 @@
+The sound effects in this directory are derived from these Kenney audio packs:
+
+- Casino Audio 1.1: https://kenney.nl/assets/casino-audio
+- Interface Sounds 1.0: https://kenney.nl/assets/interface-sounds
+- RPG Audio 1.0: https://kenney.nl/assets/rpg-audio
+
+License: Creative Commons Zero (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Created and distributed by Kenney (https://kenney.nl/).
+The original license files state that these assets may be used in personal and commercial projects and that credit is appreciated but not mandatory.
+
+Source file mapping:
+
+- attack.ogg: RPG Audio / chop.ogg
+- coin.ogg: Casino Audio / chip-lay-2.ogg
+- defeat.ogg: Interface Sounds / error_006.ogg
+- discard.ogg: Casino Audio / card-slide-7.ogg
+- draw.ogg: Casino Audio / card-slide-2.ogg
+- effect.ogg: Interface Sounds / bong_001.ogg
+- play.ogg: Casino Audio / card-shove-2.ogg
+- reveal.ogg: Casino Audio / card-place-3.ogg
+- tap.ogg: Interface Sounds / switch_004.ogg
+- trigger.ogg: RPG Audio / metalClick.ogg
+- turn.ogg: Interface Sounds / confirmation_002.ogg
+- victory.ogg: Interface Sounds / confirmation_001.ogg
